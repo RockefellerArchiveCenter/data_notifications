@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.7](https://github.com/RockefellerArchiveCenter/data_notifications/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([c24f36c](https://github.com/RockefellerArchiveCenter/data_notifications/commit/c24f36c44e689acc42b8dc3c02f4e162ca2add10))
+* **deps:** Scheduled dependency updates ([c24f36c](https://github.com/RockefellerArchiveCenter/data_notifications/commit/c24f36c44e689acc42b8dc3c02f4e162ca2add10))
+* **deps:** Scheduled dependency updates ([dc3af87](https://github.com/RockefellerArchiveCenter/data_notifications/commit/dc3af87892b97a08ed8ced499d99786f54fdaefb))
+* **deps:** Scheduled dependency updates ([dc3af87](https://github.com/RockefellerArchiveCenter/data_notifications/commit/dc3af87892b97a08ed8ced499d99786f54fdaefb))
+* **deps:** Scheduled dependency updates ([240c8a0](https://github.com/RockefellerArchiveCenter/data_notifications/commit/240c8a0f3a4d709ecb9ac4320dc49e7f3a20e33c))
+
 ## [1.0.6](https://github.com/RockefellerArchiveCenter/data_notifications/compare/v1.0.5...v1.0.6) (2026-11-02)
 
 
